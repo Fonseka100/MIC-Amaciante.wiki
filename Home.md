@@ -4,7 +4,7 @@ Alunos:
 Danilo Cardoso RA:   
 Tarcísio Fonseca Guidoni RA: 488941
 
-**Descrição**
+**Descrição**  
 Este trabalho consiste em um sistema que informa o momento correto para colocar o amaciante em uma máquina de lavar antiga, tendo como principal objetivo a praticidade e evitar o possível esquecimento ou atraso dessa operação.
 
 **Componentes Utilizados**  
