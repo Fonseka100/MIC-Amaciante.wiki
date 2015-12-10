@@ -23,12 +23,12 @@ Quando o botão passa pela posição do enxágue, a qual chamaremos de crítica,
 
 # Componentes Utilizados  
 1 - Arduino Mega 2560  
-1 - Fonte DC 5V  
-1 - Motor de Passo 
-1 - Microcontrolador uln2003 
-1 - Grove LCD RGB Backlight  
-1 - Grove Smart Relay  
-1 - Grove LED  
+1 - Fonte DC 5V
+1 - Motor de Passo
+1 - Microcontrolador uln2003
+1 - Grove LCD RGB Backlight
+1 - Grove Smart Relay
+1 - Grove LED
 1 - Grove Light Sensor  
 1 - Grove Base Shield  
 1 - Grove Buzzer  
