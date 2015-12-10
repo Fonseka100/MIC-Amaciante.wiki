@@ -5,17 +5,19 @@ Danilo Cardoso RA: 413437
 Tarcísio Fonseca Guidoni RA: 488941
 
 **Introdução**  
+
 Este trabalho consiste em um sistema que informa o momento correto para colocar o amaciante em uma máquina de lavar antiga, tendo como principal objetivo a praticidade e evitar o possível esquecimento ou atraso dessa operação.
 
 **Problema**
 Em máquinas de lavar roupas que são antigas, não há o dispenser para se colocar amaciante o que requer um constante monitoramento do tempo uma vez que este deve ser colocado durante o momento do enxágue. Se a pessoa perder este tempo suas roupas ficarão sem o amaciante pois a máquina já terá drenado toda a água para a centrifugação das mesmas.
 
 **Solução**
+
 Este projeto desenvolvido no laboratório de Microcontroladores e Aplicações traz uma solução para o problema supracitado. Sua instalação requer:
 
-1 barreira móvel a ser acoplada no botão rotacional da máquina de lavar 
-2 um LED na posição do enxágue ou no momento cujo amaciante deva ser colocado
-3 um sensor de luz na posição oposta ao LED com espaço para a passagem da barreira entre eles   
+* barreira móvel a ser acoplada no botão rotacional da máquina de lavar 
+* um LED na posição do enxágue ou no momento cujo amaciante deva ser colocado
+* um sensor de luz na posição oposta ao LED com espaço para a passagem da barreira entre eles   
 
 Quando o botão passa pela posição do enxágue, a qual chamaremos de crítica, a barreira bloqueia a luz oriunda do LED e faz com que haja uma diferença significativa lida pelo sensor de luz. Essa diferença é então interpretada pelo Arduino de modo a pausar o funcionamento da máquina e sinalizar que o amaciante deva ser colocado. Através de um botão o usuário pode voltar o funcionamento da mesma após ter colocado o amaciante.
 
