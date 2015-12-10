@@ -37,6 +37,8 @@ Quando o botão passa pela posição do enxágue, a qual chamaremos de crítica,
 # Esquemático
 ![Esquemático](https://github.com/Fonseka100/MIC-Amaciante/blob/master/Imagens/Esquematico.png)
 
+[Clique aqui para abrir no schematics.com](http://www.schematics.com/project/mic-amaciante-24750/)
+
 # Funcionamento do Projeto 
 Inicialmente quando o circuito for ligado, o motor de passo começará a girar, de acordo com a velocidade desejada, para representar o botão rotacional de uma máquina de lavar antiga. Assim, quando o motor de passo girar a ponto da barreira acoplada adentrar na região crítica, será chamada a rotina _amaciante_ pois será bloqueada a passagem de luz para o sensor.  
 A rotina _amaciante_ desligará o motor de passo através do relê, o LCD RGB BackLight irá apresentar uma mensagem indicando que é o momento de colocar o amaciante no cesto de roupas e uma buzina será acionada para alertar o usuário. Após o usuário colocar o amaciante, ele deverá apertar um botão para sinalizar que o procedimento foi feito, este por sua vez irá gerar uma interrupção que irá limpar a mensagem do LCD e o relê irá acionar novamente o motor.
