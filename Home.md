@@ -32,9 +32,11 @@ Quando o botão passa pela posição do enxágue, a qual chamaremos de crítica,
 * Grove - Light Sensor  
 * Grove - Base Shield  
 * Grove - Buzzer  
-* Grove - DIP LED Red-Red  
+* Grove - DIP LED Red-Red
+
+# Esquemático
 
 # Funcionamento do Projeto 
-Inicialmente quando a máquina for acionada, o motor de passo começará a girar, de acordo com a velocidade desejada, para representar o tempo em que a máquina funcionará antes de colocar o amaciante. Assim quando o motor de passo realizar uma ciclo completo,  ocorrerá uma interrupção pois o motor irá bloquear a passagem de luz para o sensor.  
-Após o ciclo completo e com a interrupção, o motor de passo será desligado através do relay, e o LCD RGB BackLight irá apresentar uma mensagem indicando que é o momento de colocar o amaciante no dispenser e também uma buzina será acionada para alertar o usuário. Após o usuário colocar o amaciante, ele deve apertar um botão, para sinalizar que o procedimento foi feito, este botão irá gerar uma interrupção, que irá limpar a mensagem do LCD e o relé irá acionar novamente o motor.  
-Este repositório apresentar também imagens e vídeos que ilustram o funcionamento do projeto além do código utilizado.
+Inicialmente quando o circuito for ligado, o motor de passo começará a girar, de acordo com a velocidade desejada, para representar o botão rotacional de uma máquina de lavar antiga. Assim, quando o motor de passo girar a ponto da barreira acoplada adentrar na região crítica, será chamada a rotina _amaciante_ pois será bloqueada a passagem de luz para o sensor.  
+A rotina _amaciante_ desligará o motor de passo através do relê, o LCD RGB BackLight irá apresentar uma mensagem indicando que é o momento de colocar o amaciante no cesto de roupas e uma buzina será acionada para alertar o usuário. Após o usuário colocar o amaciante, ele deverá apertar um botão para sinalizar que o procedimento foi feito, este por sua vez irá gerar uma interrupção que irá limpar a mensagem do LCD e o relê irá acionar novamente o motor.
+Seguem imagens do circuito:
