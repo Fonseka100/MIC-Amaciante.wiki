@@ -26,13 +26,13 @@ Quando o botão passa pela posição do enxágue, a qual chamaremos de crítica,
 1 - Fonte DC 5V  
 1 - Motor de Passo
 1 - Microcontrolador uln2003
-1 - Grove - LCD RGB Backlight  
-1 - Grove - Smart Relay  
-1 - Grove - LED  
-1 - Grove - Light Sensor  
-1 - Grove - Base Shield  
-1 - Grove - Buzzer  
-1 - Grove - DIP LED Red-Red  
+1 - Grove LCD RGB Backlight  
+1 - Grove Smart Relay  
+1 - Grove LED  
+1 - Grove Light Sensor  
+1 - Grove Base Shield  
+1 - Grove Buzzer  
+1 - Grove DIP LED Red-Red  
 
 # Funcionamento do Projeto 
 Inicialmente quando a máquina for acionada, o motor de passo começará a girar, de acordo com a velocidade desejada, para representar o tempo em que a máquina funcionará antes de colocar o amaciante. Assim quando o motor de passo realizar uma ciclo completo,  ocorrerá uma interrupção pois o motor irá bloquear a passagem de luz para o sensor.  
