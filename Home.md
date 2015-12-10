@@ -22,17 +22,17 @@ Este projeto desenvolvido no laboratório de Microcontroladores e Aplicações t
 Quando o botão passa pela posição do enxágue, a qual chamaremos de crítica, a barreira bloqueia a luz oriunda do LED e faz com que haja uma diferença significativa lida pelo sensor de luz. Essa diferença é então interpretada pelo Arduino de modo a pausar o funcionamento da máquina e sinalizar que o amaciante deva ser colocado. Através de um botão o usuário pode voltar o funcionamento da mesma após ter colocado o amaciante.
 
 # Componentes Utilizados  
-1 - Arduino Mega 2560  
-1 - Fonte DC 5V
-1 - Motor de Passo
-1 - Microcontrolador uln2003
-1 - Grove LCD RGB Backlight
-1 - Grove Smart Relay
-1 - Grove LED
-1 - Grove Light Sensor  
-1 - Grove Base Shield  
-1 - Grove Buzzer  
-1 - Grove DIP LED Red-Red  
+* Arduino Mega 2560  
+* Fonte DC 5V
+* Motor de Passo
+* Microcontrolador uln2003
+* Grove - LCD RGB Backlight
+* Grove - Smart Relay
+* Grove - LED
+* Grove - Light Sensor  
+* Grove - Base Shield  
+* Grove - Buzzer  
+* Grove - DIP LED Red-Red  
 
 # Funcionamento do Projeto 
 Inicialmente quando a máquina for acionada, o motor de passo começará a girar, de acordo com a velocidade desejada, para representar o tempo em que a máquina funcionará antes de colocar o amaciante. Assim quando o motor de passo realizar uma ciclo completo,  ocorrerá uma interrupção pois o motor irá bloquear a passagem de luz para o sensor.  
