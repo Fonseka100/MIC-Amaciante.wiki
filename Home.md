@@ -35,6 +35,7 @@ Quando o botão passa pela posição do enxágue, a qual chamaremos de crítica,
 * Grove - DIP LED Red-Red
 
 # Esquemático
+![Esquemático](https://github.com/Fonseka100/MIC-Amaciante/blob/master/Imagens/Esquematico.png)
 
 # Funcionamento do Projeto 
 Inicialmente quando o circuito for ligado, o motor de passo começará a girar, de acordo com a velocidade desejada, para representar o botão rotacional de uma máquina de lavar antiga. Assim, quando o motor de passo girar a ponto da barreira acoplada adentrar na região crítica, será chamada a rotina _amaciante_ pois será bloqueada a passagem de luz para o sensor.  
